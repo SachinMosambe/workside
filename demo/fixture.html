@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Workside Local Demo Fixture</title>
+    <style>
+      body {
+        font-family: system-ui, -apple-system, sans-serif;
+        max-width: 780px;
+        margin: 32px auto;
+        padding: 0 20px;
+        color: #17221d;
+        background: #fcfdfb;
+        line-height: 1.5;
+      }
+      section {
+        border: 1px solid #d7e1d9;
+        border-radius: 12px;
+        padding: 16px;
+        margin-bottom: 20px;
+      }
+      textarea,
+      [contenteditable="true"] {
+        width: 100%;
+        min-height: 84px;
+        padding: 10px;
+        border-radius: 8px;
+        border: 1px solid #d7e1d9;
+        font-family: inherit;
+        font-size: 14px;
+        box-sizing: border-box;
+      }
+      pre {
+        background: #f2f6f3;
+        padding: 12px;
+        border-radius: 8px;
+        overflow-x: auto;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Workside Demo Fixture</h1>
+    <p>Select text in any surface below and press <strong>Ctrl+Shift+Y</strong> (or right-click → <strong>Improve with Workside</strong>).</p>
+
+    <section>
+      <h2>1. Email Compose (Gmail-style ContentEditable)</h2>
+      <div contenteditable="true" aria-label="Message Body" role="textbox">Build failed again. I’ll check it and update you.</div>
+    </section>
+
+    <section>
+      <h2>2. AI Prompt Composer (ChatGPT-style Textarea)</h2>
+      <textarea aria-label="Message ChatGPT" placeholder="Ask anything">Fix my Jenkins pipeline.</textarea>
+    </section>
+
+    <section>
+      <h2>3. Read-only Log Snippet (Copy-only)</h2>
+      <pre>[2026-12-05 10:14:22] ERROR stage=Deploy-UAT exitCode=137 OOMKilled container=api-worker</pre>
+    </section>
+
+    <section>
+      <h2>4. Password Field (Excluded)</h2>
+      <input type="password" value="super-secret-token" aria-label="API Secret" />
+    </section>
+  </body>
+</html>
